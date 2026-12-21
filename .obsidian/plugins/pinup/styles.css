@@ -1,0 +1,147 @@
+.pinup-row {
+  position: relative;
+  padding-inline-end: 34px;
+}
+
+.pinup-row.is-pinup-hidden {
+  display: none;
+}
+
+.pinup-inline-button {
+  position: absolute;
+  inset-inline-end: 5px;
+  top: 50%;
+  display: inline-flex;
+  width: 26px;
+  height: 26px;
+  align-items: center;
+  justify-content: center;
+  padding: 2px;
+  color: var(--text-muted);
+  opacity: 1;
+  transform: translateY(-50%);
+  transition: opacity 100ms ease, color 100ms ease, background-color 100ms ease;
+}
+
+.pinup-inline-button:hover,
+.pinup-inline-button:focus-visible {
+  color: var(--text-normal);
+}
+
+.pinup-inline-button.is-pin-up {
+  color: var(--interactive-accent);
+}
+
+.pinup-inline-button > svg {
+  width: 18px;
+  height: 18px;
+  flex: 0 0 18px;
+  opacity: 1;
+}
+
+.workspace-leaf-content[data-type="file-explorer"] .pinup-row .pinup-inline-button > svg {
+  opacity: 1;
+}
+
+.is-mobile .pinup-row {
+  padding-inline-end: 50px;
+}
+
+.is-mobile .pinup-inline-button {
+  inset-inline-end: 2px;
+  width: 44px;
+  height: 44px;
+}
+
+.pinup-shelf-item-icon svg {
+  width: 100%;
+  height: 100%;
+  opacity: 1;
+}
+
+.pinup-shelf-item-icon svg,
+.pinup-inline-button.is-pin-up > svg {
+  stroke: currentColor;
+  stroke-width: 2.75px;
+  paint-order: stroke fill;
+}
+
+.pinup-shelf-item-icon[data-pinup-icon-source="nicons"] svg,
+.pinup-inline-button.is-pin-up[data-pinup-icon-source="nicons"] > svg {
+  stroke-width: 8px;
+}
+
+.pinup-shelf {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2px;
+  margin: 4px 8px 7px;
+  padding: 4px;
+  border: 1px solid var(--background-modifier-border);
+  border-radius: var(--radius-m);
+  background: var(--background-secondary);
+}
+
+.pinup-shelf-item {
+  display: flex;
+  width: 100%;
+  min-width: 0;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px;
+  padding: 2px 5px;
+  border: 0;
+  border-radius: var(--radius-s);
+  color: var(--text-muted);
+  background: var(--background-primary);
+  box-shadow: none;
+  font: inherit;
+  font-size: var(--font-ui-smaller);
+  line-height: var(--line-height-tight);
+  text-align: start;
+  cursor: pointer;
+  transition: color 100ms ease, background-color 100ms ease, transform 100ms ease;
+}
+
+.pinup-shelf-item:hover,
+.pinup-shelf-item:focus-visible {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+}
+
+.pinup-shelf-item-icon {
+  display: inline-flex;
+  width: 12px;
+  height: 12px;
+  flex: 0 0 12px;
+}
+
+.pinup-shelf-item-title {
+  min-width: 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Fit more pins in the mobile drawer while keeping full touch targets. */
+.is-mobile .pinup-shelf {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 112px), 1fr));
+  margin: 0 0 4px;
+  padding: 3px;
+}
+
+.is-mobile .pinup-shelf-item {
+  min-height: 44px;
+}
+
+.is-mobile .pinup-shelf-item:active {
+  color: var(--text-normal);
+  background: var(--background-modifier-hover);
+  transform: scale(0.985);
+}
+
+.is-mobile .pinup-shelf-item-icon {
+  width: 14px;
+  height: 14px;
+  flex-basis: 14px;
+}

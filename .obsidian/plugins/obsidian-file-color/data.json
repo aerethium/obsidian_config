@@ -1,0 +1,17 @@
+{
+  "cascadeColors": true,
+  "colorBackground": false,
+  "palette": [
+    {
+      "id": "gnZzGbKffS03WIbkyqEJL",
+      "name": "obsidian purple",
+      "value": "#a882ff"
+    }
+  ],
+  "fileColors": [
+    {
+      "path": "00 - Firelink shrine 🔥✨.md",
+      "color": "gnZzGbKffS03WIbkyqEJL"
+    }
+  ]
+}

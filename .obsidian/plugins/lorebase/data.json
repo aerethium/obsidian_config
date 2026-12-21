@@ -1,0 +1,2143 @@
+{
+  "language": "en",
+  "onlineExtrasEnabled": true,
+  "settingsLayoutMode": "tabs",
+  "accentColor": "#e4a47e",
+  "showAddModeChoice": true,
+  "cardClickAction": "open",
+  "updatedEditor": false,
+  "ratingScale": {
+    "mode": "classic",
+    "max": 5,
+    "classicPreset": "themed",
+    "classicSeason": "spring",
+    "classicHoliday": "christmas",
+    "step": 1,
+    "display": "custom"
+  },
+  "completionDateBadgeFormat": "short",
+  "completionDateBadgeFormats": {
+    "music": "short",
+    "games": "short",
+    "anime": "short",
+    "movies": "short",
+    "series": "short",
+    "books": "short",
+    "manga": "short"
+  },
+  "enabledMedia": {
+    "games": true,
+    "anime": true,
+    "movies": true,
+    "series": true,
+    "books": true,
+    "manga": true,
+    "music": true
+  },
+  "releaseCalendarMediaTypes": [
+    "game",
+    "anime",
+    "movie",
+    "series",
+    "book",
+    "manga"
+  ],
+  "releaseCalendarViewMode": "calendar",
+  "releaseCalendarScope": "upcoming",
+  "customGroups": [],
+  "particleEffect": "none",
+  "particleIntensity": 40,
+  "animateParticlesWithReducedMotion": false,
+  "descriptionLines": 6,
+  "horizontalDescriptionLines": 6,
+  "scrollCardDescriptions": false,
+  "showDiscoveryBadge": true,
+  "overlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 7,
+      "y": 57.3
+    }
+  },
+  "horizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "overlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "horizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "animeDescriptionLines": 6,
+  "animeHorizontalDescriptionLines": 6,
+  "movieDescriptionLines": 6,
+  "movieHorizontalDescriptionLines": 6,
+  "seriesDescriptionLines": 6,
+  "seriesHorizontalDescriptionLines": 6,
+  "bookDescriptionLines": 6,
+  "bookHorizontalDescriptionLines": 6,
+  "mangaDescriptionLines": 6,
+  "mangaHorizontalDescriptionLines": 6,
+  "animeOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 2,
+      "y": 21
+    }
+  },
+  "animeHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "movieOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 2,
+      "y": 59.3
+    }
+  },
+  "movieHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "seriesOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 7,
+      "y": 56.2
+    }
+  },
+  "seriesHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "bookOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 7,
+      "y": 55.8
+    }
+  },
+  "bookHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "mangaOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 5
+    },
+    "year": {
+      "x": 7,
+      "y": 13
+    },
+    "format": {
+      "x": 30,
+      "y": 13
+    },
+    "description": {
+      "x": 7,
+      "y": 54.8
+    }
+  },
+  "mangaHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 7,
+      "y": 7
+    },
+    "year": {
+      "x": 7,
+      "y": 20
+    },
+    "format": {
+      "x": 30,
+      "y": 20
+    },
+    "description": {
+      "x": 2,
+      "y": 35
+    }
+  },
+  "animeOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "animeHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "movieOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "movieHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "seriesOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "seriesHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "bookOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "bookHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "mangaOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "mangaHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": true
+  },
+  "overlayApplyToAllMedia": false,
+  "badges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "horizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "animeBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "animeHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "movieBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "movieHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "seriesBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "seriesHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "bookBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "bookHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "mangaBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "mangaHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "musicDescriptionLines": 6,
+  "musicHorizontalDescriptionLines": 6,
+  "musicOverlayTextLayout": {
+    "title": {
+      "x": 0,
+      "y": 0
+    },
+    "year": {
+      "x": 0,
+      "y": 40
+    },
+    "format": {
+      "x": 0,
+      "y": 0
+    },
+    "description": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "musicHorizontalOverlayTextLayout": {
+    "title": {
+      "x": 0,
+      "y": 0
+    },
+    "year": {
+      "x": 0,
+      "y": 14
+    },
+    "format": {
+      "x": 0,
+      "y": 0
+    },
+    "description": {
+      "x": 0,
+      "y": 0
+    }
+  },
+  "musicOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": false
+  },
+  "musicHorizontalOverlayTextVisibility": {
+    "title": true,
+    "year": true,
+    "format": false,
+    "description": false
+  },
+  "musicBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "musicHorizontalBadges": {
+    "status": {
+      "enabled": true,
+      "position": "bottom-right",
+      "iconOnly": false,
+      "showReleaseCountdown": true,
+      "alwaysShowCompletionDate": false,
+      "x": 70,
+      "y": 86
+    },
+    "rating": {
+      "enabled": true,
+      "position": "bottom-right",
+      "mode": "emoji",
+      "x": 88,
+      "y": 86
+    },
+    "favorite": {
+      "enabled": true,
+      "position": "top-right",
+      "subtlePulse": false,
+      "x": 90,
+      "y": 10
+    },
+    "workType": {
+      "enabled": true,
+      "position": "top-right",
+      "x": 70,
+      "y": 10
+    },
+    "communityRating": {
+      "enabled": false,
+      "position": "top-left",
+      "x": 8,
+      "y": 10,
+      "icon": "star"
+    }
+  },
+  "statusLabels": {
+    "games": {},
+    "anime": {},
+    "movies": {},
+    "series": {},
+    "books": {},
+    "manga": {},
+    "music": {}
+  },
+  "tagPresets": {
+    "games": [
+      {
+        "id": "check-later",
+        "label": "Check later",
+        "tag": "check-later",
+        "icon": "clock"
+      },
+      {
+        "id": "play-soon",
+        "label": "Play soon",
+        "tag": "play-soon",
+        "icon": "play"
+      },
+      {
+        "id": "wait-early-access",
+        "label": "Wait for early access to end",
+        "tag": "wait-early-access",
+        "icon": "hourglass"
+      },
+      {
+        "id": "next-playthrough",
+        "label": "Next in queue",
+        "tag": "next-in-queue",
+        "icon": "list-start"
+      }
+    ]
+  },
+  "noteImport": {
+    "sourceFolderPath": "",
+    "targetMedia": "auto",
+    "writeMode": "copy",
+    "fieldMappings": [
+      {
+        "key": "name",
+        "aliases": [
+          "name",
+          "title",
+          "Title"
+        ]
+      },
+      {
+        "key": "poster",
+        "aliases": [
+          "poster",
+          "image",
+          "cover",
+          "thumbnail"
+        ]
+      },
+      {
+        "key": "poster_b",
+        "aliases": [
+          "poster_b",
+          "backdrop",
+          "banner",
+          "image_b"
+        ]
+      },
+      {
+        "key": "plot",
+        "aliases": [
+          "plot",
+          "summary",
+          "description"
+        ]
+      },
+      {
+        "key": "genres",
+        "aliases": [
+          "genres",
+          "genre",
+          "Genre"
+        ]
+      },
+      {
+        "key": "year",
+        "aliases": [
+          "year",
+          "Year"
+        ]
+      },
+      {
+        "key": "released",
+        "aliases": [
+          "released",
+          "releaseDate",
+          "date"
+        ]
+      },
+      {
+        "key": "rating",
+        "aliases": [
+          "rating",
+          "userRating",
+          "score"
+        ]
+      },
+      {
+        "key": "status",
+        "aliases": [
+          "status"
+        ]
+      },
+      {
+        "key": "url",
+        "aliases": [
+          "url",
+          "source",
+          "link"
+        ]
+      }
+    ],
+    "blacklist": []
+  },
+  "migrations": {
+    "animeProgressCardStyle": false,
+    "templateTypeField": true,
+    "gameTemplateTypeField": true,
+    "mangaTemplateAdultField": true,
+    "mangaTemplateWorkTypeField": true,
+    "releaseCalendarTemplateDates": true,
+    "orderedTemplateFields": true,
+    "completeTemplateSchema": true,
+    "gameTrackingTemplateFields": true,
+    "gameDefaultVisibilityFilters": true,
+    "jikanMangaProviderV1": true,
+    "columnGridDefaults": true,
+    "horizontalFourColumns": true,
+    "raisedCardTextDefaults": true,
+    "countriesTemplateFields": true
+  },
+  "games": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/games",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "series",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "series",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "series",
+        "order": "asc"
+      },
+      "workTypes": [],
+      "rules": [
+        {
+          "id": "default-game-adult-hidden",
+          "field": "adult",
+          "fieldType": "boolean",
+          "operator": "isFalse",
+          "value": false
+        },
+        {
+          "id": "default-game-custom-hidden",
+          "field": "custom",
+          "fieldType": "boolean",
+          "operator": "isFalse",
+          "value": false
+        }
+      ],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": true
+  },
+  "anime": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/anime",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "progress",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "dateStarted",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "dateStarted",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "desc"
+      },
+      "workTypes": [],
+      "rules": [],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": true,
+    "posterMode": "active-part"
+  },
+  "movies": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/movies",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "dateFinished",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "dateFinished",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "desc"
+      },
+      "workTypes": [],
+      "rules": [],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": false
+  },
+  "series": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/series",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "name",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "name",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "desc"
+      },
+      "workTypes": [],
+      "rules": [],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": false,
+    "posterMode": "active-part"
+  },
+  "books": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/books",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "name",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "name",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "desc"
+      },
+      "workTypes": [],
+      "rules": [],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": false
+  },
+  "manga": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 400,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 5,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 0.6666666666666666,
+      "horizontalRatio": 1.6
+    },
+    "folderPath": "06 - Lore/manga",
+    "columns": 5,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": false,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 380,
+    "customCardImageRatio": 0.72,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "name",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "name",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "desc"
+      },
+      "workTypes": [],
+      "rules": [],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": true
+  },
+  "music": {
+    "cardGrid": {
+      "desktop": {
+        "mode": "columns",
+        "width": 220,
+        "horizontalWidth": 340,
+        "columns": 7,
+        "horizontalColumns": 4,
+        "gap": 16
+      },
+      "mobile": {
+        "mode": "columns",
+        "width": 150,
+        "horizontalWidth": 300,
+        "columns": 7,
+        "horizontalColumns": 4,
+        "gap": 10
+      },
+      "posterRatio": 1,
+      "horizontalRatio": 1.5454545454545454
+    },
+    "folderPath": "06 - Lore/music",
+    "columns": 7,
+    "cardSize": "medium",
+    "cardStyle": "hover",
+    "customCardSize": true,
+    "customCardMinWidth": 220,
+    "customCardMinHeight": 180,
+    "customCardImageRatio": 1,
+    "customHorizontalCardMinWidth": 340,
+    "customHorizontalCardHeight": 220,
+    "showAnimeSeasonProgress": true,
+    "showAnimeEpisodeProgress": true,
+    "bookCoverEffect": false,
+    "bookshelfEffect": false,
+    "orientation": "vertical",
+    "sortField": "name",
+    "sortOrder": "asc",
+    "viewState": {
+      "sort": {
+        "field": "name",
+        "order": "asc"
+      },
+      "group": {
+        "mode": "none",
+        "order": "asc"
+      },
+      "workTypes": [],
+      "rules": [
+        {
+          "id": "music-kind",
+          "field": "musicKind",
+          "fieldType": "list",
+          "operator": "containsAny",
+          "value": [
+            "album"
+          ]
+        }
+      ],
+      "tags": [],
+      "genres": []
+    },
+    "savedViews": [],
+    "activeSavedViewId": null,
+    "showAdultInAll": false,
+    "noteTemplate": {
+      "templateEnabled": true,
+      "templateMode": "simple",
+      "templateFields": [
+        "type",
+        "music_kind",
+        "title",
+        "artist",
+        "album",
+        "poster",
+        "description",
+        "year",
+        "released",
+        "countries",
+        "genres",
+        "tags",
+        "duration",
+        "tracks",
+        "status",
+        "rating",
+        "detailed_ratings",
+        "favorite",
+        "url",
+        "integration_provider",
+        "integration_id",
+        "parent_album",
+        "parent_track_id",
+        "cssclasses"
+      ],
+      "template": "---\ntype: {{VALUE:type}}\nmusic_kind: {{VALUE:music_kind}}\ntitle: {{VALUE:title}}\nartist: {{VALUE:artist|wikilink}}\nalbum: {{VALUE:album}}\nposter: {{VALUE:poster}}\ndescription: {{VALUE:description}}\nyear: {{VALUE:year}}\nreleased: {{VALUE:released}}\ncountries: {{VALUE:countries}}\ngenres: {{VALUE:genres|wikilink}}\ntags: {{VALUE:tags}}\nduration: {{VALUE:duration}}\ntracks: {{VALUE:tracks}}\nstatus: {{VALUE:status}}\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailed_ratings}}\nfavorite: {{VALUE:favorite}}\nurl: {{VALUE:url}}\nintegration_provider: {{VALUE:integration_provider}}\nintegration_id: {{VALUE:integration_id}}\nparent_album: {{VALUE:parent_album}}\nparent_track_id: {{VALUE:parent_track_id}}\ncssclasses: {{VALUE:cssclasses}}\n---"
+    },
+    "albumCoverMode": "square",
+    "trackCoverMode": "square",
+    "provider": "musicbrainz",
+    "lastfmApiKey": ""
+  },
+  "integrations": {
+    "enabled": true,
+    "compactTemplates": false,
+    "requestCooldownSeconds": 1,
+    "imageStorage": {
+      "enabled": true,
+      "folderPath": "98 - Assets/lorebase"
+    },
+    "providers": {
+      "rawg": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "steam": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "steamgriddb": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "igdb": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "anilist": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "kitsu": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "jikan": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "shikimori": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "tmdb": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "tvmaze": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "omdb": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "hardcover": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "googlebooks": {
+        "enabled": false,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "openlibrary": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "mangaupdates": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "mangadex": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "comicvine": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      },
+      "vndb": {
+        "enabled": true,
+        "apiKey": "",
+        "clientSecret": ""
+      }
+    },
+    "media": {
+      "games": {
+        "provider": "steam",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "workType",
+          "adult",
+          "name",
+          "poster",
+          "posterHorizontal",
+          "plot",
+          "gameSeries",
+          "dlc",
+          "genres",
+          "tags",
+          "platforms",
+          "playedOn",
+          "platformPlaythroughs",
+          "year",
+          "countries",
+          "released",
+          "developers",
+          "publishers",
+          "userRating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "repeatCount",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "main",
+          "main_plus_sides",
+          "perfectionist",
+          "integrationSource",
+          "steamAppId",
+          "playtime",
+          "progressPercent",
+          "achievementsUnlocked",
+          "achievementsTotal",
+          "gameModes",
+          "url"
+        ],
+        "howLongToBeatEnabled": false,
+        "template": "---\ntype: \"game\"\nwork_type: \"{{VALUE:workType}}\"\nSex18: {{VALUE:isAdult}}\nname: \"{{VALUE:name}}\"\nposter: \"{{VALUE:Poster}}\"\nposter_b: \"{{VALUE:PosterHorizontal}}\"\nplot: \"{{VALUE:Plot}}\"\ngameSeries:\ndlc: {{VALUE:dlc}}\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: {{VALUE:tags}}\nplatforms: \"{{VALUE:platforms}}\"\nplayed_on: {{VALUE:playedOn}}\nplatform_playthroughs: {{VALUE:platformPlaythroughs}}\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: \"{{VALUE:released}}\"\ndevelopers: \"{{VALUE:developers|wikilink}}\"\npublishers: \"{{VALUE:publishers|wikilink}}\"\nuserRating: {{VALUE:userRating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\nrepeat_count: {{VALUE:repeatCount}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nmain: {{VALUE:main}}\nmain_plus_sides: {{VALUE:main_plus_sides}}\nperfectionist: {{VALUE:perfectionist}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nsteamAppId: {{VALUE:steamAppId}}\nplaytime: {{VALUE:playtime}}\nprogress_percent: {{VALUE:progressPercent}}\nachievements_unlocked: {{VALUE:achievementsUnlocked}}\nachievements_total: {{VALUE:achievementsTotal}}\ngame_modes: {{VALUE:gameModes}}\nurl: \"{{VALUE:url}}\"\n---"
+      },
+      "anime": {
+        "provider": "anilist",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "countryOfOrigin",
+          "adult",
+          "name",
+          "alternativeTitles",
+          "image",
+          "imageHorizontal",
+          "posterMode",
+          "plot",
+          "genres",
+          "tags",
+          "year",
+          "countries",
+          "released",
+          "studios",
+          "format",
+          "animeParts",
+          "seasonTotal",
+          "rating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "repeatCount",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "integrationSource",
+          "anilistId",
+          "url"
+        ],
+        "template": "---\ntype: \"anime\"\ncountry_of_origin: \"{{VALUE:countryOfOrigin}}\"\nSex18: {{VALUE:isAdult}}\ntitle: \"{{VALUE:name}}\"\nalt_titles: {{VALUE:alternativeTitles}}\nimage: \"{{VALUE:image}}\"\nimage_b: \"{{VALUE:ImageHorizontal}}\"\nposter_mode: {{VALUE:posterMode}}\nplot: \"{{VALUE:Plot}}\"\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: \"{{VALUE:tags}}\"\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: {{VALUE:released}}\nstudios: \"{{VALUE:studios|wikilink}}\"\nformat: \"{{VALUE:format}}\"\nseason_current: {{VALUE:seasonCurrent}}\nepisode_current: {{VALUE:episodeCurrent}}\nepisode_total: {{VALUE:episodeTotal}}\nactive_part_id: \"{{VALUE:activePartId}}\"\nanime_parts:\n{{VALUE:animePartsYaml}}\nseason_total: {{VALUE:seasonTotal}}\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\nrepeat_count: {{VALUE:repeatCount}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nanilist_id: {{VALUE:anilistId}}\nurl: \"{{VALUE:url}}\"\n---"
+      },
+      "movies": {
+        "provider": "tmdb",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "workType",
+          "name",
+          "poster",
+          "posterHorizontal",
+          "plot",
+          "genres",
+          "tags",
+          "year",
+          "countries",
+          "released",
+          "runtime",
+          "director",
+          "actors",
+          "rating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "repeatCount",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "movieParts",
+          "episodeCurrent",
+          "episodeTotal",
+          "integrationSource",
+          "url"
+        ],
+        "template": "---\ntype: \"movie\"\nwork_type: \"{{VALUE:workType}}\"\ntitle: \"{{VALUE:name}}\"\nposter: \"{{VALUE:Poster}}\"\nposter_b: \"{{VALUE:PosterHorizontal}}\"\nplot: \"{{VALUE:Plot}}\"\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: {{VALUE:tags}}\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: {{VALUE:released}}\nruntime: {{VALUE:runtime}}\ndirectors: \"{{VALUE:directors|wikilink}}\"\nactors: \"{{VALUE:actors|wikilink}}\"\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\nrepeat_count: {{VALUE:repeatCount}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nactive_part_id: \"{{VALUE:activePartId}}\"\nmovie_parts:\n{{VALUE:videoPartsYaml}}\nepisode_current: {{VALUE:episodeCurrent}}\nepisode_total: {{VALUE:episodeTotal}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nurl: \"{{VALUE:url}}\"\n---"
+      },
+      "series": {
+        "provider": "tmdb",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "workType",
+          "name",
+          "poster",
+          "posterHorizontal",
+          "posterMode",
+          "plot",
+          "genres",
+          "tags",
+          "year",
+          "countries",
+          "released",
+          "runtime",
+          "director",
+          "actors",
+          "networks",
+          "studios",
+          "seasons",
+          "seasonCurrent",
+          "episodeCurrent",
+          "episodeTotal",
+          "seriesParts",
+          "rating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "repeatCount",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "integrationSource",
+          "url"
+        ],
+        "template": "---\ntype: \"series\"\nwork_type: \"{{VALUE:workType}}\"\ntitle: \"{{VALUE:name}}\"\nposter: \"{{VALUE:Poster}}\"\nposter_b: \"{{VALUE:PosterHorizontal}}\"\nposter_mode: {{VALUE:posterMode}}\nplot: \"{{VALUE:Plot}}\"\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: {{VALUE:tags}}\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: {{VALUE:released}}\nruntime: {{VALUE:runtime}}\ndirectors: \"{{VALUE:directors|wikilink}}\"\nactors: \"{{VALUE:actors|wikilink}}\"\nnetworks: {{VALUE:networks}}\nstudios: {{VALUE:studios}}\nseasons: {{VALUE:seasons}}\nseason_current: {{VALUE:seasonCurrent}}\nepisode_current: {{VALUE:episodeCurrent}}\nepisode_total: {{VALUE:episodeTotal}}\nactive_part_id: \"{{VALUE:activePartId}}\"\nseries_parts:\n{{VALUE:videoPartsYaml}}\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\nrepeat_count: {{VALUE:repeatCount}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nurl: \"{{VALUE:url}}\"\n---"
+      },
+      "books": {
+        "provider": "hardcover",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "name",
+          "poster",
+          "posterHorizontal",
+          "plot",
+          "authors",
+          "publisher",
+          "genres",
+          "tags",
+          "year",
+          "countries",
+          "released",
+          "pageCurrent",
+          "pageTotal",
+          "chapterCurrent",
+          "chapterTotal",
+          "rating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "integrationSource",
+          "url"
+        ],
+        "template": "---\ntype: \"book\"\ntitle: \"{{VALUE:name}}\"\nposter: \"{{VALUE:Poster}}\"\nposter_b: \"{{VALUE:PosterHorizontal}}\"\nplot: \"{{VALUE:Plot}}\"\nauthors: \"{{VALUE:authors|wikilink}}\"\npublisher: \"{{VALUE:publisher}}\"\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: \"{{VALUE:tags}}\"\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: {{VALUE:released}}\npage_current: {{VALUE:pageCurrent}}\npage_total: {{VALUE:pageTotal}}\nchapter_current: {{VALUE:chapterCurrent}}\nchapter_total: {{VALUE:chapterTotal}}\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nurl: \"{{VALUE:url}}\"\n---"
+      },
+      "manga": {
+        "provider": "anilist",
+        "templateEnabled": true,
+        "templateMode": "simple",
+        "templateFields": [
+          "type",
+          "workType",
+          "name",
+          "alternativeTitles",
+          "poster",
+          "posterHorizontal",
+          "plot",
+          "authors",
+          "artists",
+          "genres",
+          "tags",
+          "year",
+          "countries",
+          "released",
+          "chapterCurrent",
+          "chapterTotal",
+          "volumeCurrent",
+          "volumeTotal",
+          "mangaParts",
+          "rating",
+          "detailedRatings",
+          "communityRating",
+          "communityVotes",
+          "communityRatingProvider",
+          "status",
+          "started",
+          "finished",
+          "repeatCount",
+          "priority",
+          "favorite",
+          "relatedMedia",
+          "adult",
+          "integrationSource",
+          "anilistId",
+          "url"
+        ],
+        "template": "---\ntype: \"manga\"\nwork_type: \"{{VALUE:workType}}\"\ntitle: \"{{VALUE:name}}\"\nalt_titles: {{VALUE:alternativeTitles}}\nposter: \"{{VALUE:Poster}}\"\nposter_b: \"{{VALUE:PosterHorizontal}}\"\nplot: \"{{VALUE:Plot}}\"\nauthors: \"{{VALUE:authors|wikilink}}\"\nartists: \"{{VALUE:artists}}\"\ngenres: \"{{VALUE:genres|wikilink}}\"\ntags: \"{{VALUE:tags}}\"\nyear: {{VALUE:Year}}\ncountries: {{VALUE:countries}}\nreleased: {{VALUE:released}}\nchapter_current: {{VALUE:chapterCurrent}}\nchapter_total: {{VALUE:chapterTotal}}\nvolume_current: {{VALUE:volumeCurrent}}\nvolume_total: {{VALUE:volumeTotal}}\nactive_part_id: \"{{VALUE:activePartId}}\"\nmanga_parts:\n{{VALUE:mangaPartsYaml}}\nrating: {{VALUE:rating}}\ndetailed_ratings: {{VALUE:detailedRatings}}\ncommunityRating: {{VALUE:communityRating}}\ncommunityVotes: {{VALUE:communityVotes}}\ncommunityRatingProvider: \"{{VALUE:communityRatingProvider}}\"\nstatus: \"{{VALUE:status}}\"\nstarted: {{VALUE:started}}\nfinished: {{VALUE:finished}}\nrepeat_count: {{VALUE:repeatCount}}\npersonal_priority: {{VALUE:priority}}\nfavorite: false\nrelated_media: {{VALUE:relatedMedia}}\nSex18: {{VALUE:isAdult}}\nintegration_provider: \"{{VALUE:integrationProvider}}\"\nintegration_id: \"{{VALUE:integrationId}}\"\nanilist_id: {{VALUE:anilistId}}\nurl: \"{{VALUE:url}}\"\n---"
+      }
+    }
+  },
+  "steamSync": {
+    "steamId": "",
+    "apiKey": "",
+    "importOwnedGames": true,
+    "importWishlist": true,
+    "duplicateMode": "skip",
+    "statusWithPlaytime": "not_started",
+    "statusWithoutPlaytime": "not_started",
+    "statusWishlist": "wishlist",
+    "fields": {
+      "playtime": true,
+      "genres": true,
+      "releaseDate": true
+    },
+    "autoSyncPlaytimeOnStartup": false
+  },
+  "anilistSync": {
+    "clientId": "",
+    "accessToken": "",
+    "username": "",
+    "autoSyncOnStartup": false,
+    "syncDeletions": false,
+    "lastSynced": {}
+  },
+  "traktSync": {
+    "clientId": "",
+    "accessToken": "",
+    "refreshToken": "",
+    "expiresAt": 0,
+    "username": "",
+    "movieProvider": "tmdb",
+    "seriesProvider": "tvmaze",
+    "twoWay": false,
+    "autoSyncOnStartup": false,
+    "lastSynced": {}
+  },
+  "playstationSync": {
+    "secretId": "",
+    "accountId": "",
+    "onlineId": "",
+    "scope": "played",
+    "metadataProvider": "psn",
+    "importPlaytime": true,
+    "importTrophies": true,
+    "autoSyncOnStartup": false,
+    "showProgress": true
+  },
+  "mediaWorkTypes": {
+    "manga": {
+      "types": [
+        {
+          "value": "Manga"
+        },
+        {
+          "value": "Manhwa"
+        },
+        {
+          "value": "Manhua"
+        },
+        {
+          "value": "Light novel"
+        },
+        {
+          "value": "Webtoon"
+        },
+        {
+          "value": "One-shot"
+        },
+        {
+          "value": "Doujinshi"
+        },
+        {
+          "value": "Comics"
+        }
+      ],
+      "redirects": {}
+    },
+    "game": {
+      "types": [
+        {
+          "value": "Game"
+        },
+        {
+          "value": "Visual novel"
+        }
+      ],
+      "redirects": {}
+    },
+    "movie": {
+      "types": [
+        {
+          "value": "Movie"
+        },
+        {
+          "value": "Animation"
+        },
+        {
+          "value": "Documentary"
+        }
+      ],
+      "redirects": {}
+    },
+    "series": {
+      "types": [
+        {
+          "value": "Series"
+        },
+        {
+          "value": "Animated series"
+        },
+        {
+          "value": "Documentary series"
+        },
+        {
+          "value": "TV show"
+        }
+      ],
+      "redirects": {}
+    },
+    "anime": {
+      "types": [
+        {
+          "value": "JP"
+        },
+        {
+          "value": "CN"
+        },
+        {
+          "value": "KR"
+        },
+        {
+          "value": "US"
+        },
+        {
+          "value": "TW"
+        },
+        {
+          "value": "FR"
+        },
+        {
+          "value": "GB"
+        },
+        {
+          "value": "CA"
+        }
+      ],
+      "redirects": {}
+    }
+  },
+  "statusEditorLayout": "list",
+  "statusCustomization": {},
+  "statisticsDeletionStarted": 1795814582311,
+  "lastSeenReleaseVersion": "4.0.1",
+  "communityLinkCache": {
+    "updatedAt": 1796795080238,
+    "links": [
+      {
+        "id": "kofi",
+        "label": "Ko-fi",
+        "url": "https://ko-fi.com/murch1k",
+        "icon": "brand:kofi"
+      },
+      {
+        "id": "discord",
+        "label": "Discord",
+        "url": "https://discord.gg/fZ8FbPhG2",
+        "icon": "brand:discord"
+      },
+      {
+        "id": "patreon",
+        "label": "Patreon",
+        "url": "https://www.patreon.com/c/Murch1k",
+        "icon": "brand:patreon"
+      },
+      {
+        "id": "github",
+        "label": "GitHub",
+        "url": "https://github.com/Murchi1k/obsidian-lorebase-plugin",
+        "icon": "lucide:github"
+      }
+    ]
+  },
+  "statisticsDeletions": [
+    {
+      "path": "06 - Lore/anime/anime.idx.md",
+      "title": "anime.idx",
+      "type": "anime",
+      "at": 1795815777215,
+      "added": 1792495465542,
+      "finished": null,
+      "status": "planned",
+      "genres": [],
+      "favorite": false,
+      "rating": null
+    },
+    {
+      "path": "06 - Lore/anime/aot.md",
+      "title": "aot",
+      "type": "anime",
+      "at": 1795816035986,
+      "added": 1795815733244,
+      "finished": null,
+      "status": "planned",
+      "genres": [],
+      "favorite": false,
+      "rating": null
+    },
+    {
+      "path": "06 - Lore/anime/Attack on Titan Final Season.md",
+      "title": "Attack on Titan Final Season",
+      "type": "anime",
+      "at": 1795816713890,
+      "added": 1795816123688,
+      "finished": null,
+      "finishedPeriod": "unknown",
+      "finishedYear": null,
+      "status": "active",
+      "genres": [
+        "action",
+        "drama",
+        "fantasy",
+        "mystery"
+      ],
+      "favorite": true,
+      "rating": 5
+    },
+    {
+      "path": "06 - Lore/games/DARK SOULS™ REMASTERED.md",
+      "title": "DARK SOULS™: REMASTERED",
+      "type": "game",
+      "at": 1795816769053,
+      "added": 1795816729548,
+      "finished": null,
+      "status": "planned",
+      "genres": [
+        "action"
+      ],
+      "favorite": true,
+      "rating": 5
+    },
+    {
+      "path": "06 - Lore/anime/86.md",
+      "title": "86",
+      "type": "anime",
+      "added": 1796794357800,
+      "finished": null,
+      "status": "planned",
+      "genres": [],
+      "favorite": false,
+      "rating": null,
+      "at": 1796794490370
+    }
+  ],
+  "credentialRefs": {}
+}

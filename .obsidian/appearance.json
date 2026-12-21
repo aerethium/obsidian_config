@@ -1,0 +1,11 @@
+{
+  "cssTheme": "Baseline",
+  "accentColor": "",
+  "enabledCssSnippets": [
+    "arabic-font",
+    "Firelink-Shrine",
+    "Firelink-Shrine-Pictures"
+  ],
+  "theme": "system",
+  "showRibbon": true
+}
